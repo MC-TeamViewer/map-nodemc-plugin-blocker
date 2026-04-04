@@ -5,6 +5,9 @@
 // @description  屏蔽 map.nodemc.cc 中导致卡顿的 nodes 地图扩展
 // @match        https://map.nodemc.cc/*
 // @match        http://map.nodemc.cc/*
+// @homepageURL  https://github.com/MC-TeamViewer/map-nodemc-plugin-blocker
+// @homepage     https://github.com/MC-TeamViewer/map-nodemc-plugin-blocker
+// @license      MIT
 // @grant        none
 // @inject-into  page
 // @run-at       document-start
