@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         NodeMC nodes 扩展屏蔽
 // @namespace    nodemc-nodes-blocker
-// @version      0.1.0
+// @version      0.1.1
 // @description  屏蔽 map.nodemc.cc 中导致卡顿的 nodes 地图扩展
 // @match        https://map.nodemc.cc/*
 // @match        http://map.nodemc.cc/*
